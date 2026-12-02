@@ -1,15 +1,15 @@
 cask "hissabeth" do
-  version "0.1.0"
-  sha256 "334d937d3f8ba447de3d1babe74cbcb9f4ffc77aa95734e8a86687f84f4180ce"
+  version "0.1.1"
+  sha256 "0500f1655cc269ebfca0e2f0a1f52274df7a0245e4f87de6585fa1c76a00aab3"
 
-  url "https://github.com/yihtseu/Hissabeth/releases/download/v#{version}/hissabeth_#{version}_aarch64.dmg"
+  url "https://github.com/yihtseu/Hissabeth/releases/download/v#{version}/Hissabeth_#{version}_aarch64.dmg"
   name "Hissabeth"
   desc "Desktop optical workbench for lens design and laser benches"
   homepage "https://www.hissabeth.org"
 
   depends_on arch: :arm64
 
-  app "hissabeth.app"
+  app "Hissabeth.app"
 
   caveats <<~EOS
     hissabeth is not notarized. After installing, open it once, then go to
