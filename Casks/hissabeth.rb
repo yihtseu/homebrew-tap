@@ -1,8 +1,6 @@
-# Updated by the release workflow in yihtseu/Hissabeth on every stable release.
-# The sha256 below is a placeholder until the first release is published.
 cask "hissabeth" do
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "334d937d3f8ba447de3d1babe74cbcb9f4ffc77aa95734e8a86687f84f4180ce"
 
   url "https://github.com/yihtseu/Hissabeth/releases/download/v#{version}/hissabeth_#{version}_aarch64.dmg"
   name "Hissabeth"
