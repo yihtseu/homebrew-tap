@@ -1,6 +1,6 @@
 cask "hissabeth" do
   version "0.1.2"
-  sha256 "b9cd720307f3b489b72d9f1655c96168781f0460cec4365d6563cd5f54567ff6"
+  sha256 "5b7dbec5d79fe1c4f5225b1cf939a54acdca2348048499c6b67de059bf09c9f0"
 
   url "https://github.com/yihtseu/Hissabeth/releases/download/v#{version}/Hissabeth_#{version}_aarch64.dmg"
   name "Hissabeth"
